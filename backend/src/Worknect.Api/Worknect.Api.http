@@ -1,0 +1,6 @@
+@Worknect.Api_HostAddress = http://localhost:5174
+
+GET {{Worknect.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
